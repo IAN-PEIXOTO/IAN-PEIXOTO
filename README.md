@@ -1,6 +1,6 @@
 ## Olá, eu sou o Ian Victor! 👋
 
-Estudante de Engenharia de Software e profissional de suporte técnico, com experiência em análise de incidentes, consultas SQL e homologação de funcionalidades em sistemas corporativos. Atualmente aprofundando conhecimentos em Java, Spring Boot e APIs REST.
+Estudante de Engenharia de Software e Help Desk em um software contábil, com consultas SQL em Firebird e PostgreSQL e análise de erros de ICMS e impostos. Atualmente aprofundando conhecimentos em Java, Spring Boot e APIs REST.
 
 <img align="right" height="150" src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif"/>
 
