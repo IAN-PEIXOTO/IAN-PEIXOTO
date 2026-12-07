@@ -1,8 +1,8 @@
 # Ian Victor Peixoto
 
-**Desenvolvedor Back-end Java em formação** · Estudante de Engenharia de Software (Unicesumar)
+**Desenvolvedor Java em formação** · Engenharia de Software e IA aplicada · Estudante na Unicesumar
 
-Trabalho com Help Desk em um software contábil, onde resolvo ocorrências direto no banco com SQL (Firebird e PostgreSQL) e investigo erros de ICMS e impostos. Estou construindo minha transição para o desenvolvimento back-end com Java, e cada tecnologia que listo aqui foi usada em um projeto público.
+Trabalho com Help Desk em um software contábil, onde resolvo ocorrências direto no banco com SQL (Firebird e PostgreSQL) e investigo erros de ICMS e impostos. Estou construindo minha transição para o desenvolvimento back-end com Java e estudando IA aplicada, e cada tecnologia que listo aqui foi usada em um projeto público.
 
 <div>
   <a href="mailto:ianvictorpeixoto2008@hotmail.com"><img src="https://img.shields.io/badge/E--mail-0078D4?style=for-the-badge&logo=microsoftoutlook&logoColor=white"></a>
