@@ -2,6 +2,8 @@
 
 **Desenvolvedor Java em formação** · Engenharia de Software e IA aplicada · Estudante na Unicesumar
 
+*Java developer in training, studying Software Engineering and applied AI. Based in Maringá, Brazil. English: intermediate.*
+
 Trabalho com Help Desk em um software contábil, onde resolvo ocorrências direto no banco com SQL (Firebird e PostgreSQL) e investigo erros de ICMS e impostos. Estou construindo minha transição para o desenvolvimento back-end com Java e estudando IA aplicada. As tecnologias de "Uso em projetos" estão em repositórios públicos; o que ainda estou aprendendo fica separado em "Estudando agora".
 
 <div>
@@ -11,10 +13,10 @@ Trabalho com Help Desk em um software contábil, onde resolvo ocorrências diret
 
 ## Projetos em destaque
 
-| Projeto | Descrição | Tecnologias |
+| Projeto | O que faz | O que pratiquei |
 |---|---|---|
-| [asynchronous-queue-java](https://github.com/IAN-PEIXOTO/asynchronous-queue-java) | Consulta de CEP em API externa, com persistência em PostgreSQL. Próximas etapas: fila com RabbitMQ, retry e DLQ. | Java 21, Hibernate/JPA, PostgreSQL, Docker Compose, Maven |
-| [ESOFT-AEP-2S](https://github.com/IAN-PEIXOTO/ESOFT-AEP-2S) | Sistema de terminal em C para planejar e acompanhar ações de saúde na escola, com validações, fluxogramas, casos de uso e registro de testes. | C |
+| [asynchronous-queue-java](https://github.com/IAN-PEIXOTO/asynchronous-queue-java) | Consulta CEPs na API ViaCEP e persiste o resultado em PostgreSQL. Próxima etapa: fila com RabbitMQ, retry e DLQ. | Java 21, consumo de API HTTP, JPA/Hibernate, Docker Compose, configuração por variáveis de ambiente |
+| [ESOFT-AEP-2S](https://github.com/IAN-PEIXOTO/ESOFT-AEP-2S) | Sistema de terminal em C para planejar e acompanhar ações de saúde na escola. | C, validação de entradas, funções por responsabilidade, fluxogramas, casos de uso e registro de testes |
 
 ## Tecnologias
 
@@ -30,9 +32,8 @@ Trabalho com Help Desk em um software contábil, onde resolvo ocorrências diret
 
 APIs REST com Spring Boot, mensageria, testes automatizados e IA aplicada ao back-end.
 
-## Atividade
+## Em andamento
 
-<div align="center">
-  <img width="49%" src="https://raw.githubusercontent.com/IAN-PEIXOTO/IAN-PEIXOTO/main/profile-summary-card-output/dark/3-stats.svg"/>
-  <img width="49%" src="https://raw.githubusercontent.com/IAN-PEIXOTO/IAN-PEIXOTO/main/profile-summary-card-output/dark/1-repos-per-language.svg"/>
-</div>
+- Lendo *Desenvolvimento Real de Software* e aplicando os conceitos (KISS, separação de responsabilidades) em um analisador de extratos bancários.
+- Evoluindo o `asynchronous-queue-java` com mensageria assíncrona (RabbitMQ).
+- Próximos passos: API REST com Spring Boot e testes com JUnit.
