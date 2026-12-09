@@ -34,6 +34,4 @@ APIs REST com Spring Boot, mensageria, testes automatizados e IA aplicada ao bac
 
 ## Em andamento
 
-- Lendo *Desenvolvimento Real de Software* e aplicando os conceitos (KISS, separação de responsabilidades) em um analisador de extratos bancários.
-- Evoluindo o `asynchronous-queue-java` com mensageria assíncrona (RabbitMQ).
-- Próximos passos: API REST com Spring Boot e testes com JUnit.
+Estou lendo *Desenvolvimento Real de Software* e aplicando os conceitos, como KISS e separação de responsabilidades, em um analisador de extratos bancários. Em paralelo, evoluo o `asynchronous-queue-java` com mensageria assíncrona usando RabbitMQ. Os próximos passos são uma API REST com Spring Boot e testes com JUnit.
